@@ -1,0 +1,6 @@
+# Local chat backups contain sensitive conversation data.
+codex-chat-backup-*/
+codex-chat-backup-*.zip
+
+# Optional destination snapshots created before a restore.
+.codex.pre-restore-*/
